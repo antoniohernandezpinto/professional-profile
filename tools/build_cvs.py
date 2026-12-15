@@ -35,7 +35,7 @@ PAGES={
   'projects':'PROYECTOS SELECCIONADOS', 'international':'EXPERIENCIA INTERNACIONAL', 'education':'FORMACIÓN',
   'certifications':'CERTIFICACIONES Y CURSOS', 'links':'ENLACES', 'foot':'Currículum',
   'summary':'Profesional de QA y automatización de pruebas con experiencia en calidad de software desde 2007. Automatización con Python desde 2019, testing web y API, frameworks y CI/CD. Trayectoria previa con Java y coordinación de equipos QA.',
-  'tech':'Python · pytest · Selenium · Playwright · API testing · Java · Behave/Gherkin · Jenkins · Docker · Git / Bitbucket · Jira · SQL · RabbitMQ · Google SecOps',
+  'tech':'Python · Selenium · API testing · Java · Behave/Gherkin · Jenkins · Docker · Git / Bitbucket · Jira · SQL · RabbitMQ · Google SecOps',
   'current':'Telefónica Tech (ElevenPaths) — empleador actual', 'currentdate':'Abr. 2019 – Actualidad',
   'phase1':'Proyecto Thanos para BBVA · Oct. 2026 – Actualidad',
   'phase1text':'Diseño, planificación y ejecución de playbooks de Google SecOps para BBVA desde Telefónica Tech.',
@@ -53,7 +53,7 @@ PAGES={
   'canontext':'Soporte técnico y resolución de incidencias de hardware y software.',
   'skills':[
    '<b>Testing:</b> funcional, regresión, smoke, GUI y UAT; diseño y ejecución de pruebas web y API.',
-   '<b>Automatización:</b> Python, pytest, Selenium, Playwright, Java, Behave/Gherkin.',
+   '<b>Automatización:</b> Python, Selenium, Java, Behave/Gherkin.',
    '<b>CI/CD y gestión:</b> Jenkins, Docker, Kubernetes, Git, Bitbucket, Jira y Redmine.',
    '<b>Datos y sistemas:</b> SQL, MySQL, Elasticsearch, Oracle; Windows, Ubuntu, Android e iOS.'
   ],
@@ -71,7 +71,7 @@ PAGES={
   'projects':'SELECTED PROJECTS', 'international':'INTERNATIONAL EXPERIENCE', 'education':'EDUCATION',
   'certifications':'CERTIFICATIONS & TRAINING', 'links':'LINKS', 'foot':'Resume',
   'summary':'QA and test automation professional with software quality experience since 2007. Focused on Python automation since 2019, web and API testing, frameworks and CI/CD. Earlier experience with Java automation and QA team coordination.',
-  'tech':'Python · pytest · Selenium · Playwright · API testing · Java · Behave/Gherkin · Jenkins · Docker · Git / Bitbucket · Jira · SQL · RabbitMQ · Google SecOps',
+  'tech':'Python · Selenium · API testing · Java · Behave/Gherkin · Jenkins · Docker · Git / Bitbucket · Jira · SQL · RabbitMQ · Google SecOps',
   'current':'Telefónica Tech (ElevenPaths) — current employer', 'currentdate':'Apr 2019 – Present',
   'phase1':'Thanos project for BBVA · Oct 2026 – Present',
   'phase1text':'Design, planning and execution of Google SecOps playbooks for BBVA through Telefónica Tech.',
@@ -89,7 +89,7 @@ PAGES={
   'canontext':'Technical support and troubleshooting of hardware and software issues.',
   'skills':[
    '<b>Testing:</b> functional, regression, smoke, GUI and UAT; web and API test design and execution.',
-   '<b>Automation:</b> Python, pytest, Selenium, Playwright, Java, Behave/Gherkin.',
+   '<b>Automation:</b> Python, Selenium, Java, Behave/Gherkin.',
    '<b>CI/CD &amp; management:</b> Jenkins, Docker, Kubernetes, Git, Bitbucket, Jira and Redmine.',
    '<b>Data &amp; systems:</b> SQL, MySQL, Elasticsearch, Oracle; Windows, Ubuntu, Android and iOS.'
   ],
@@ -238,12 +238,12 @@ def executive(c,d):
     c.setFillColor(MIST);c.roundRect(right-12,74,rw+24,side_top-74+14,9,fill=1,stroke=0)
     y_side=section(c,d['technologies'],right,side_top-13,rw)
     techlines=[
-       '<b>Python</b> · pytest · Selenium · Playwright',
+       '<b>Python</b> · Selenium',
        '<b>APIs</b> · Behave / Gherkin · Java',
        '<b>CI/CD</b> · Jenkins · Docker · Git',
        '<b>Otros</b> · SQL · RabbitMQ · Google SecOps',
     ] if d['foot']=='Currículum' else [
-       '<b>Python</b> · pytest · Selenium · Playwright',
+       '<b>Python</b> · Selenium',
        '<b>APIs</b> · Behave / Gherkin · Java',
        '<b>CI/CD</b> · Jenkins · Docker · Git',
        '<b>Other</b> · SQL · RabbitMQ · Google SecOps',
@@ -263,7 +263,7 @@ def detailed_page1(c,d):
     y=section(c,d['profile'],x,H-146,w)
     y=para(c,d['summary'],x,y,w,10.5,15.3,INK,after=18)
     # Horizontal compact expertise strip visually connects page 1 with page 2.
-    strip='Python  ·  pytest  ·  Selenium  ·  Playwright  ·  API testing  ·  Jenkins / CI-CD  ·  Google SecOps'
+    strip='Python  ·  Selenium  ·  API testing  ·  Jenkins / CI-CD  ·  Google SecOps'
     c.setFillColor(PALE);c.roundRect(x,y-31,w,34,7,fill=1,stroke=0)
     tx(c,x+11,y-21,strip,'Lato-Bold',8.9,SEA)
     y-=50

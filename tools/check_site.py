@@ -16,6 +16,9 @@ issues = []
 for p in root.rglob('*'):
     if p.is_file() and p.suffix.lower() in {'.html', '.md', '.js', '.css', '.py', '.xml', '.txt'}:
         content = p.read_text(encoding='utf-8')
+        for blocked in ('py' + 'test', 'Play' + 'wright'):
+            if blocked.casefold() in content.casefold():
+                issues.append(f'{p.relative_to(root)}: removed framework reference remains')
         if email_re.search(content):
             issues.append(f'{p.relative_to(root)}: contains an email address')
 
