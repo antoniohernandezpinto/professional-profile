@@ -37,6 +37,14 @@ jobs:
       - name: Verify website and every downloadable PDF
         run: python tools/check_site.py
 
+      - name: Upload regenerated PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: regenerated-cvs
+          path: assets/cv/*.pdf
+          if-no-files-found: error
+          retention-days: 7
+
       - name: Commit regenerated PDFs
         run: |
           git config user.name "github-actions[bot]"
