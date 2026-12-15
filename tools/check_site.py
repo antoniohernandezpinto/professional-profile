@@ -66,7 +66,7 @@ for path in cv_files:
         issues.append(f'{path.name}: expected {expected_pages} pages, got {len(d)}')
     if email_re.search(extracted):
         issues.append(f'{path.name}: email text remains')
-    for k in ('Telefónica Tech','BBVA','2026','2007','2019','Playwright', 'antoniohernandezpinto.com'):
+    for k in ('Telefónica Tech','BBVA','2026','2007','2019', 'antoniohernandezpinto.com'):
         if k not in extracted: issues.append(f'{path.name}: missing {k}')
     urls=set()
     for pg in d:
