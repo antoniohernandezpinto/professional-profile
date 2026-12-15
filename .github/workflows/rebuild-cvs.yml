@@ -45,7 +45,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-      - name: Commit regenerated PDFs
+      - name: Publish regenerated PDFs on a review branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,5 +54,5 @@ jobs:
             echo "No PDF changes to commit."
           else
             git commit -m "Regenerate downloadable CVs without outdated framework references"
-            git push
+            git push origin HEAD:refs/heads/automated/cv-pdf-refresh-2026-12-15
           fi
